@@ -1,1 +1,5 @@
 # The Very Basics of Noodle
+So, you want to know how to map with noodle?  Don't worry, this guide will give you all the tools to do so whether you have no coding experience or are a coding veteran.  A great resource to have is the [noodle extensions community](https://discord.gg/CEmmaZ8ZXb), jump in and ask your questions there!  I'm assuming you already know how to map so the first step is to set up your map in [ChroMapper](https://github.com/Caeden117/ChroMapper) 
+after doing that, the first tool we will look at is called ScuffedWalls
+# ScuffedWalls
+[ScuffedWalls](https://github.com/thelightdesigner/ScuffedWalls) is a great beginner friendly resource which accommodates people with little to no coding experience well.  The ScuffedWalls docs are some of the best I've ever seen so I'll probably leave them to explain most of this to you.  
